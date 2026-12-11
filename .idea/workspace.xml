@@ -1,10 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
   <component name="ChangeListManager">
-    <list default="true" id="7cf32979-e98a-4845-a0a0-4518f17d1e0e" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/PythonProject6.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/PythonProject6.iml" afterDir="false" />
+    <list default="true" id="7cf32979-e98a-4845-a0a0-4518f17d1e0e" name="Changes" comment="urdate">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -28,61 +29,61 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0" />
-      <entry key="S5" value="1.0" />
-      <entry key="S10" value="1.0" />
-      <entry key="S30" value="1.0" />
-      <entry key="S60" value="1.0" />
-      <entry key="M2" value="1.0" />
-      <entry key="M5" value="1.0" />
-      <entry key="M10" value="1.0" />
-      <entry key="M15" value="1.0" />
-      <entry key="M30" value="1.0" />
-      <entry key="H1" value="1.0" />
-      <entry key="H2" value="1.0" />
-      <entry key="H4" value="1.0" />
-      <entry key="D1" value="1.0" />
-      <entry key="W1" value="1.0" />
+      <entry key="MS100" value="1.000000000000001" />
+      <entry key="MS500" value="1.0012050113472328" />
+      <entry key="S2" value="1.2957181486626903" />
+      <entry key="S5" value="1.926160227880837" />
+      <entry key="S10" value="2.362904147377201" />
+      <entry key="S30" value="2.9046561973128444" />
+      <entry key="S60" value="3.2867049302161395" />
+      <entry key="M2" value="3.85126252099944" />
+      <entry key="M5" value="4.988043000882948" />
+      <entry key="M10" value="5.7838215578188725" />
+      <entry key="M15" value="6.132743125226054" />
+      <entry key="M30" value="6.53520218231193" />
+      <entry key="H1" value="6.759204148966101" />
+      <entry key="H2" value="6.877422078492346" />
+      <entry key="H4" value="6.938155602036336" />
+      <entry key="D1" value="6.98961455388707" />
+      <entry key="W1" value="6.998514441619873" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="0.0" />
-      <entry key="S2" value="0.0" />
-      <entry key="S5" value="0.0" />
-      <entry key="S10" value="0.0" />
-      <entry key="S30" value="0.0" />
-      <entry key="S60" value="0.0" />
-      <entry key="M2" value="0.0" />
-      <entry key="M5" value="0.0" />
-      <entry key="M10" value="0.0" />
-      <entry key="M15" value="0.0" />
-      <entry key="M30" value="0.0" />
-      <entry key="H1" value="0.0" />
-      <entry key="H2" value="0.0" />
-      <entry key="H4" value="0.0" />
-      <entry key="D1" value="0.0" />
-      <entry key="W1" value="0.0" />
+      <entry key="MS500" value="5.372158436441222E-146" />
+      <entry key="S2" value="4.814344935191256E-37" />
+      <entry key="S5" value="2.9717678586143313E-15" />
+      <entry key="S10" value="5.4513923529813305E-8" />
+      <entry key="S30" value="0.0037917161079776903" />
+      <entry key="S60" value="0.06157691213415699" />
+      <entry key="M2" value="0.24814695672959003" />
+      <entry key="M5" value="0.5726425056612409" />
+      <entry key="M10" value="0.7567314620532446" />
+      <entry key="M15" value="0.8304137413980618" />
+      <entry key="M30" value="0.9112703997157275" />
+      <entry key="H1" value="0.9546048395622806" />
+      <entry key="H2" value="0.9770388116969974" />
+      <entry key="H4" value="0.9884527361978402" />
+      <entry key="D1" value="0.9980661304776591" />
+      <entry key="W1" value="0.9997235036803974" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="7.09947518222808E-4" />
-      <entry key="MS500" value="0.23455529912516776" />
-      <entry key="S2" value="0.6959231959155506" />
-      <entry key="S5" value="0.8650167654861791" />
-      <entry key="S10" value="0.9300627750244491" />
-      <entry key="S30" value="0.9761219694331014" />
-      <entry key="S60" value="0.9879888508647764" />
-      <entry key="M2" value="0.9939762828482259" />
-      <entry key="M5" value="0.9975861448754998" />
-      <entry key="M10" value="0.9987923432203012" />
-      <entry key="M15" value="0.9991947333448402" />
-      <entry key="M30" value="0.9995972855829693" />
-      <entry key="H1" value="0.9997986225150389" />
-      <entry key="H2" value="0.9998993061878976" />
-      <entry key="H4" value="0.9999496518264795" />
-      <entry key="D1" value="0.9999916084617038" />
-      <entry key="W1" value="0.9999988012045035" />
+      <entry key="MS100" value="0.9201876506248761" />
+      <entry key="MS500" value="0.9846879773506828" />
+      <entry key="S2" value="1.2904619652646636" />
+      <entry key="S5" value="1.9231346980155257" />
+      <entry key="S10" value="2.3610652131459187" />
+      <entry key="S30" value="2.9068526397828833" />
+      <entry key="S60" value="3.341487907111607" />
+      <entry key="M2" value="4.085472917280394" />
+      <entry key="M5" value="5.546918401247722" />
+      <entry key="M10" value="6.531156502195022" />
+      <entry key="M15" value="6.956199484017718" />
+      <entry key="M30" value="7.442606633888482" />
+      <entry key="H1" value="7.7117707763029975" />
+      <entry key="H2" value="7.853414346667031" />
+      <entry key="H4" value="7.926078061174708" />
+      <entry key="D1" value="7.987591319271481" />
+      <entry key="W1" value="7.998225154555386" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -94,16 +95,21 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
-    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.main.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "master",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true"
   }
-}</component>
+}]]></component>
   <component name="RunManager">
     <configuration name="main" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="PythonProject6" />
@@ -150,17 +156,88 @@
       <option name="presentableId" value="Default" />
       <updated>1796984850579</updated>
     </task>
+    <task id="LOCAL-00001" summary="test">
+      <option name="closed" value="true" />
+      <created>1796985212841</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1796985212841</updated>
+    </task>
+    <task id="LOCAL-00002" summary="test">
+      <option name="closed" value="true" />
+      <created>1796985242012</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1796985242012</updated>
+    </task>
+    <task id="LOCAL-00003" summary="test">
+      <option name="closed" value="true" />
+      <created>1796987658413</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1796987658413</updated>
+    </task>
+    <task id="LOCAL-00004" summary="Merge remote-tracking branch 'origin/master'">
+      <option name="closed" value="true" />
+      <created>1796987745603</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1796987745603</updated>
+    </task>
+    <task id="LOCAL-00005" summary="urdate">
+      <option name="closed" value="true" />
+      <created>1796988005588</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1796988005588</updated>
+    </task>
+    <task id="LOCAL-00006" summary="urdate">
+      <option name="closed" value="true" />
+      <created>1796988089636</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1796988089636</updated>
+    </task>
+    <task id="LOCAL-00007" summary="urdate">
+      <option name="closed" value="true" />
+      <created>1796988100840</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1796988100840</updated>
+    </task>
+    <task id="LOCAL-00008" summary="urdate">
+      <option name="closed" value="true" />
+      <created>1796988496781</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1796988496781</updated>
+    </task>
+    <option name="localTasksCounter" value="9" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="test" />
+    <MESSAGE value="Merge remote-tracking branch 'origin/master'" />
+    <MESSAGE value="urdate" />
+    <option name="LAST_COMMIT_MESSAGE" value="urdate" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
       <breakpoints>
         <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
           <url>file://$PROJECT_DIR$/main.py</url>
-          <line>8</line>
+          <line>10</line>
           <option name="timeStamp" value="1" />
         </line-breakpoint>
       </breakpoints>
